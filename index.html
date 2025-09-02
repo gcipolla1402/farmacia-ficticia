@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmácia Fictícia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Farmácia Fictícia</h1>
+  </header>
+
+  <main>
+    <div class="produto">
+      <img src="img.paracetamol.jpg" alt="Paracetamol 500 mg">
+      <p>Paracetamol 500 mg</p>
+      <p>R$10,00</p>
+      <button onclick="adicionarAoCarrinho('Paracetamol 500 mg', 10)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="produto">
+      <img src="img.dipirona.jpg" alt="Dipirona 500 mg">
+      <p>Dipirona 500 mg</p>
+      <p>R$8,00</p>
+      <button onclick="adicionarAoCarrinho('Dipirona 500 mg', 8)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="produto">
+      <img src="img.vitaminac.jpg" alt="Vitamina C 1000 mg">
+      <p>Vitamina C 1000 mg</p>
+      <p>R$12,00</p>
+      <button onclick="adicionarAoCarrinho('Vitamina C 1000 mg', 12)">Adicionar ao carrinho</button>
+    </div>
+  </main>
+
+  <section id="carrinho">
+    <h2>Carrinho de Compras</h2>
+    <ul id="lista-carrinho"></ul>
+    <p id="total-carrinho">Total: R$ 0,00</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Farmácia Fictícia. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
